@@ -1,36 +1,89 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## 💡 Project Concept: “Office Mode | Una Vox” for Online Meetings (Next.js App)
 
-## Getting Started
+### 🎯 The Problem
 
-First, run the development server:
+In a real-world office setup:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- 5–6 people may sit in the same room
+- They share a big screen
+- They join a meeting together physically
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+But in tools like **Google Meet** or **Zoom**, everyone joins as an individual participant — even if they are physically in the same office.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+This creates:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Duplicate video tiles
+- Multiple audio streams from the same room
+- Echo and audio management issues
+- Cluttered participant lists
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 🚀 Our Solution: Join as an “Office”
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Instead of everyone joining individually, users can:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. **Create an Office**
+   - Example: "Una Office”
 
-## Deploy on Vercel
+2. **Others Join That Office**
+   - Natt and Leo can join under “Una Office”
+   - They still use their own devices and audio
+   - But they are grouped under one visible entity
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🧠 How It Works
+
+Let’s say these people join a meeting:
+
+- Jake
+- Natt
+- Leo
+- Joel
+- Taylor
+- Braden
+
+Normally → 6 participants appear.
+
+With Office Mode:
+
+- Jake creates **Una Office**
+- Natt and Leo join Jake’s Office
+- Joel, Taylor, and Braden join individually
+
+Now the meeting shows:
+
+- Joel
+- Taylor
+- Braden
+- **Una Office (Jake, Natt, Leo)**
+
+Even though Jake, Natt, and Leo speak individually:
+
+- Other participants see them as **one participant**
+- Audio is mixed into one output stream
+- Only “Jake’s Office” appears as speaking
+
+---
+
+## 🔥 Core Goal
+
+Allow users to:
+
+> Join a meeting as a group/office/team —
+> Individual audio inputs, but represented as **one unified participant** to others.
+
+---
+
+## 🎬 Final Vision
+
+From the outside, it looks like:
+
+- 4 participants in the meeting
+
+But internally:
+
+- One participant is actually a **group of people in one office**
+
+This reduces clutter, avoids echo issues, and better reflects real-world office collaboration.
